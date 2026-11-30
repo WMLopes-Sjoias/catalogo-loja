@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "18/11/2026 00:59",
-  "total_produtos": 74,
+  "ultima_atualizacao": "30/11/2026 11:41",
+  "total_produtos": 66,
   "produtos": [
     {
       "codigo": "2000000000739",
@@ -18,15 +18,6 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "30,00",
       "imagem": "imagens/produtos/2000000000567.jpg",
-      "destaque": "novidade"
-    },
-    {
-      "codigo": "2000000000585",
-      "descricao": "BRINCOS CACAU",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000585.jpg",
       "destaque": "novidade"
     },
     {
@@ -156,24 +147,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000549",
-      "descricao": "BRINCOS MAR PROFUNDO",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000549.jpg",
-      "destaque": "novidade"
-    },
-    {
-      "codigo": "2000000000520",
-      "descricao": "BRINCOS MARFIM",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000520.jpg",
-      "destaque": "novidade"
-    },
-    {
       "codigo": "2000000000718",
       "descricao": "BRINCOS NÉVOA AZUL",
       "colecao": "GERAL",
@@ -282,15 +255,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000760",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "139,00",
-      "imagem": "imagens/produtos/2000000000760.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000619",
       "descricao": "COLAR CERÂMICA",
       "colecao": "GERAL",
@@ -327,30 +291,12 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000773",
-      "descricao": "COLAR DOIS DISCOS",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "60,00",
-      "imagem": "imagens/produtos/2000000000773.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000759",
       "descricao": "COLAR DOIS DISCOS",
       "colecao": "GERAL",
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "60,00",
       "imagem": "imagens/produtos/2000000000759.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000751",
-      "descricao": "COLAR DUNA",
-      "colecao": "GERAL",
-      "categoria": "BIJOUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000751.jpg",
       "destaque": ""
     },
     {
@@ -444,15 +390,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000191",
-      "descricao": "COLAR GOTA DE OUTONO",
-      "colecao": "GERAL",
-      "categoria": "BIJOUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000191.jpg",
-      "destaque": "novidade"
-    },
-    {
       "codigo": "2000000000242",
       "descricao": "COLAR HARMONIA",
       "colecao": "GERAL",
@@ -462,21 +399,21 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000766",
+      "descricao": "COLAR HARMONIA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "119,90",
+      "imagem": "imagens/produtos/2000000000766.jpg",
+      "destaque": "novidade"
+    },
+    {
       "codigo": "2000000000414",
       "descricao": "COLAR HARMONIA VERDE",
       "colecao": "GERAL",
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "60,00",
       "imagem": "imagens/produtos/2000000000414.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000730",
-      "descricao": "COLAR LAGOA AZUL",
-      "colecao": "GERAL",
-      "categoria": "BIJOUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000730.jpg",
       "destaque": ""
     },
     {
@@ -496,6 +433,15 @@
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000072.jpg",
       "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000760",
+      "descricao": "COLAR LUZ E SOMBRA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "139,00",
+      "imagem": "imagens/produtos/2000000000760.jpg",
+      "destaque": ""
     },
     {
       "codigo": "2000000000044",
@@ -543,15 +489,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000593",
-      "descricao": "COLAR PÉROLA DE FOGO",
-      "colecao": "GERAL",
-      "categoria": "BIJOUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000593.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000672",
       "descricao": "COLAR PÉTALA",
       "colecao": "GERAL",
@@ -579,15 +516,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000780",
-      "descricao": "COLAR TRAMAS",
-      "colecao": "GERAL",
-      "categoria": "BIJOUTERIA",
-      "preco": "35,00",
-      "imagem": "imagens/produtos/2000000000780.jpg",
-      "destaque": "novidade"
-    },
-    {
       "codigo": "2000000000782",
       "descricao": "COLAR TRANÇADO",
       "colecao": "GERAL",
@@ -606,15 +534,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000761",
-      "descricao": "CONJUNTO CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "195,00",
-      "imagem": "imagens/produtos/2000000000761.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000763",
       "descricao": "CONJUNTO CERÂMICA",
       "colecao": "GERAL",
@@ -630,6 +549,15 @@
       "categoria": "CERÂMICA",
       "preco": "195,00",
       "imagem": "imagens/produtos/2000000000768.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000761",
+      "descricao": "CONJUNTO LUNA DOURADA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "195,00",
+      "imagem": "imagens/produtos/2000000000761.jpg",
       "destaque": ""
     },
     {
