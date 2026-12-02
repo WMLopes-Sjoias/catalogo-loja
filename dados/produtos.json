@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "30/11/2026 11:41",
-  "total_produtos": 66,
+  "ultima_atualizacao": "02/12/2026 12:44",
+  "total_produtos": 67,
   "produtos": [
     {
       "codigo": "2000000000739",
@@ -252,6 +252,15 @@
       "categoria": "CERÂMICA",
       "preco": "160,00",
       "imagem": "imagens/produtos/2000000000755.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000769",
+      "descricao": "COLAR CERÂMICA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "98,00",
+      "imagem": "imagens/produtos/2000000000769.jpg",
       "destaque": ""
     },
     {
