@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "02/12/2026 12:44",
-  "total_produtos": 67,
+  "ultima_atualizacao": "03/12/2026 13:17",
+  "total_produtos": 71,
   "produtos": [
     {
       "codigo": "2000000000739",
@@ -19,6 +19,15 @@
       "preco": "30,00",
       "imagem": "imagens/produtos/2000000000567.jpg",
       "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000668",
+      "descricao": "BRINCOS BOTÂNICA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA PLÁSTICA",
+      "preco": "40,00",
+      "imagem": "imagens/produtos/2000000000668.jpg",
+      "destaque": ""
     },
     {
       "codigo": "2000000000775",
@@ -111,6 +120,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000628",
+      "descricao": "BRINCOS ESTRATOS",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA PLÁSTICA",
+      "preco": "30,00",
+      "imagem": "imagens/produtos/2000000000628.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000480",
       "descricao": "BRINCOS FLOR DE LAVANDA",
       "colecao": "GERAL",
@@ -135,6 +153,15 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "30,00",
       "imagem": "imagens/produtos/2000000000402.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000632",
+      "descricao": "BRINCOS LINHA CURVA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA PLÁSTICA",
+      "preco": "30,00",
+      "imagem": "imagens/produtos/2000000000632.jpg",
       "destaque": ""
     },
     {
@@ -174,15 +201,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000521",
-      "descricao": "BRINCOS PÉTALAS DOURADAS",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "50,00",
-      "imagem": "imagens/produtos/2000000000521.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000738",
       "descricao": "BRINCOS PÊNDULO URBANO",
       "colecao": "GERAL",
@@ -208,6 +226,24 @@
       "preco": "65,00",
       "imagem": "imagens/produtos/2000000000251.jpg",
       "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000562",
+      "descricao": "BRINCOS TRAJETÓRIA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA PLÁSTICA",
+      "preco": "30,00",
+      "imagem": "imagens/produtos/2000000000562.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000667",
+      "descricao": "BRINCOS ÓRBITA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA PLÁSTICA",
+      "preco": "30,00",
+      "imagem": "imagens/produtos/2000000000667.jpg",
+      "destaque": ""
     },
     {
       "codigo": "2000000000758",
@@ -399,15 +435,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000242",
-      "descricao": "COLAR HARMONIA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "90,00",
-      "imagem": "imagens/produtos/2000000000242.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000766",
       "descricao": "COLAR HARMONIA",
       "colecao": "GERAL",
@@ -423,6 +450,15 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "60,00",
       "imagem": "imagens/produtos/2000000000414.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000674",
+      "descricao": "COLAR HORIZONTE",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA PLÁSTICA",
+      "preco": "160,00",
+      "imagem": "imagens/produtos/2000000000674.jpg",
       "destaque": ""
     },
     {
