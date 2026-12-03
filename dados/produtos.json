@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "03/12/2026 13:17",
-  "total_produtos": 71,
+  "ultima_atualizacao": "03/12/2026 15:59",
+  "total_produtos": 73,
   "produtos": [
     {
       "codigo": "2000000000739",
@@ -261,6 +261,15 @@
       "categoria": "CERÂMICA",
       "preco": "140,00",
       "imagem": "imagens/produtos/2000000000631.jpg",
+      "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000781",
+      "descricao": "COLAR BRISA AZUL",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "50,00",
+      "imagem": "imagens/produtos/2000000000781.jpg",
       "destaque": ""
     },
     {
@@ -345,6 +354,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000751",
+      "descricao": "COLAR DUNA",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "40,00",
+      "imagem": "imagens/produtos/2000000000751.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000649",
       "descricao": "COLAR ELO FINO",
       "colecao": "GERAL",
@@ -424,6 +442,15 @@
       "preco": "60,00",
       "imagem": "imagens/produtos/2000000000669.jpg",
       "destaque": ""
+    },
+    {
+      "codigo": "2000000000780",
+      "descricao": "COLAR FRANJAS",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "35,00",
+      "imagem": "imagens/produtos/2000000000780.jpg",
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000742",
@@ -507,15 +534,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000729",
-      "descricao": "COLAR PEDRAS DA LUA",
-      "colecao": "GERAL",
-      "categoria": "BIJUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000729.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000665",
       "descricao": "COLAR PINGO DE MEL",
       "colecao": "GERAL",
@@ -534,6 +552,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000785",
+      "descricao": "COLAR PÉROLAS DA TERRA",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "40,00",
+      "imagem": "imagens/produtos/2000000000785.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000672",
       "descricao": "COLAR PÉTALA",
       "colecao": "GERAL",
@@ -541,15 +568,6 @@
       "preco": "160,00",
       "imagem": "imagens/produtos/2000000000672.jpg",
       "destaque": ""
-    },
-    {
-      "codigo": "2000000000740",
-      "descricao": "COLAR RESERVA NATURAL",
-      "colecao": "GERAL",
-      "categoria": "BIJUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000740.jpg",
-      "destaque": "novidade"
     },
     {
       "codigo": "2000000000574",
