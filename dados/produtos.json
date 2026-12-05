@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "03/12/2026 15:59",
-  "total_produtos": 73,
+  "ultima_atualizacao": "05/12/2026 11:20",
+  "total_produtos": 75,
   "produtos": [
     {
       "codigo": "2000000000739",
@@ -648,6 +648,24 @@
       "categoria": "CERÂMICA",
       "preco": "180,00",
       "imagem": "imagens/produtos/2000000000754.jpg",
+      "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000699",
+      "descricao": "GARGANTILHA GRECA",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "160,00",
+      "imagem": "imagens/produtos/2000000000699.jpg",
+      "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000663",
+      "descricao": "GARGANTILHA TRAMA DOURADA",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "180,00",
+      "imagem": "imagens/produtos/2000000000663.jpg",
       "destaque": "novidade"
     },
     {
