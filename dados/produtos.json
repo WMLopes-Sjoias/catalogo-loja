@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "05/12/2026 11:20",
-  "total_produtos": 75,
+  "ultima_atualizacao": "07/12/2026 15:01",
+  "total_produtos": 84,
   "produtos": [
     {
       "codigo": "2000000000739",
@@ -354,6 +354,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000573",
+      "descricao": "COLAR DUETO DE ELOS",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "120,00",
+      "imagem": "imagens/produtos/2000000000573.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000751",
       "descricao": "COLAR DUNA",
       "colecao": "GERAL",
@@ -370,6 +379,24 @@
       "preco": "85,00",
       "imagem": "imagens/produtos/2000000000649.jpg",
       "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000657",
+      "descricao": "COLAR ELOS ESSENCIAIS",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "120,00",
+      "imagem": "imagens/produtos/2000000000657.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000242",
+      "descricao": "COLAR ENCANTO DO MAR",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "90,00",
+      "imagem": "imagens/produtos/2000000000242.jpg",
+      "destaque": ""
     },
     {
       "codigo": "2000000000741",
@@ -396,6 +423,15 @@
       "categoria": "CERÂMICA",
       "preco": "90,00",
       "imagem": "imagens/produtos/2000000000633.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000575",
+      "descricao": "COLAR ESPIRAL DE LUZ",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "300,00",
+      "imagem": "imagens/produtos/2000000000575.jpg",
       "destaque": ""
     },
     {
@@ -496,6 +532,15 @@
       "preco": "35,00",
       "imagem": "imagens/produtos/2000000000778.jpg",
       "destaque": ""
+    },
+    {
+      "codigo": "2000000000572",
+      "descricao": "COLAR LAÇOS DE LUZ",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "120,00",
+      "imagem": "imagens/produtos/2000000000572.jpg",
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000072",
@@ -675,6 +720,42 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "30,00",
       "imagem": "imagens/produtos/2000000000447.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000558",
+      "descricao": "PULSEIRA CONTORNO",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "160,00",
+      "imagem": "imagens/produtos/2000000000558.jpg",
+      "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000789",
+      "descricao": "PULSEIRA ELO DE LUZ",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "160,00",
+      "imagem": "imagens/produtos/2000000000789.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000571",
+      "descricao": "PULSEIRA ESTRELA GUIA",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "180,00",
+      "imagem": "imagens/produtos/2000000000571.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000559",
+      "descricao": "PULSEIRA PREGO",
+      "colecao": "GERAL",
+      "categoria": "FOLHEADO A OURO",
+      "preco": "180,00",
+      "imagem": "imagens/produtos/2000000000559.jpg",
       "destaque": ""
     }
   ]
