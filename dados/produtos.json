@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "07/12/2026 15:03",
-  "total_produtos": 75,
+  "ultima_atualizacao": "07/12/2026 16:42",
+  "total_produtos": 80,
   "produtos": [
     {
       "codigo": "2000000000668",
@@ -189,7 +189,7 @@
       "categoria": "CERÂMICA",
       "preco": "140,00",
       "imagem": "imagens/produtos/2000000000631.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000781",
@@ -198,6 +198,15 @@
       "categoria": "BIJUTERIA",
       "preco": "50,00",
       "imagem": "imagens/produtos/2000000000781.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000730",
+      "descricao": "COLAR CAMINHOS DA TERRA",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "40,00",
+      "imagem": "imagens/produtos/2000000000730.jpg",
       "destaque": ""
     },
     {
@@ -297,6 +306,15 @@
       "categoria": "BIJUTERIA",
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000751.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000043",
+      "descricao": "COLAR ELO DE AREIA",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "130,00",
+      "imagem": "imagens/produtos/2000000000043.jpg",
       "destaque": ""
     },
     {
@@ -453,6 +471,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000593",
+      "descricao": "COLAR HORIZONTE AZUL",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "40,00",
+      "imagem": "imagens/produtos/2000000000593.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000778",
       "descricao": "COLAR LAGOA DO CARIBE",
       "colecao": "GERAL",
@@ -507,6 +534,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000773",
+      "descricao": "COLAR OLIVA SERENO",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA PLÁSTICA",
+      "preco": "60,00",
+      "imagem": "imagens/produtos/2000000000773.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000665",
       "descricao": "COLAR PINGO DE MEL",
       "colecao": "GERAL",
@@ -541,6 +577,15 @@
       "preco": "160,00",
       "imagem": "imagens/produtos/2000000000672.jpg",
       "destaque": ""
+    },
+    {
+      "codigo": "2000000000740",
+      "descricao": "COLAR RESERVA NATURAL",
+      "colecao": "GERAL",
+      "categoria": "BIJUTERIA",
+      "preco": "40,00",
+      "imagem": "imagens/produtos/2000000000740.jpg",
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000574",
