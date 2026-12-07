@@ -1,25 +1,7 @@
 {
-  "ultima_atualizacao": "07/12/2026 15:01",
-  "total_produtos": 84,
+  "ultima_atualizacao": "07/12/2026 15:03",
+  "total_produtos": 75,
   "produtos": [
-    {
-      "codigo": "2000000000739",
-      "descricao": "BRINCOS ABSTRATO CAFÉ",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "55,00",
-      "imagem": "imagens/produtos/2000000000739.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000567",
-      "descricao": "BRINCOS BARROCA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000567.jpg",
-      "destaque": "novidade"
-    },
     {
       "codigo": "2000000000668",
       "descricao": "BRINCOS BOTÂNICA",
@@ -27,15 +9,6 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000668.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000775",
-      "descricao": "BRINCOS CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "39,90",
-      "imagem": "imagens/produtos/2000000000775.jpg",
       "destaque": ""
     },
     {
@@ -138,15 +111,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000448",
-      "descricao": "BRINCOS GEOMETRIA TRIBAL",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000448.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000402",
       "descricao": "BRINCOS GOTA DE OLIVA",
       "colecao": "GERAL",
@@ -171,33 +135,6 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "30,00",
       "imagem": "imagens/produtos/2000000000471.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000718",
-      "descricao": "BRINCOS NÉVOA AZUL",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000718.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000611",
-      "descricao": "BRINCOS OUSADIA PÚRPURA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "60,00",
-      "imagem": "imagens/produtos/2000000000611.jpg",
-      "destaque": "novidade"
-    },
-    {
-      "codigo": "2000000000415",
-      "descricao": "BRINCOS PÉTALAS DE MAGENTA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000415.jpg",
       "destaque": ""
     },
     {
@@ -226,15 +163,6 @@
       "preco": "65,00",
       "imagem": "imagens/produtos/2000000000251.jpg",
       "destaque": "novidade"
-    },
-    {
-      "codigo": "2000000000562",
-      "descricao": "BRINCOS TRAJETÓRIA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000562.jpg",
-      "destaque": ""
     },
     {
       "codigo": "2000000000667",
@@ -712,15 +640,6 @@
       "preco": "180,00",
       "imagem": "imagens/produtos/2000000000663.jpg",
       "destaque": "novidade"
-    },
-    {
-      "codigo": "2000000000447",
-      "descricao": "PETALAS DO CREPÚSCULO",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000447.jpg",
-      "destaque": ""
     },
     {
       "codigo": "2000000000558",
