@@ -1,7 +1,16 @@
 {
-  "ultima_atualizacao": "07/12/2026 16:42",
+  "ultima_atualizacao": "08/12/2026 22:58",
   "total_produtos": 80,
   "produtos": [
+    {
+      "codigo": "2000000000770",
+      "descricao": "BRINCOS AREIA SERENA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "68,00",
+      "imagem": "imagens/produtos/2000000000770.jpg",
+      "destaque": ""
+    },
     {
       "codigo": "2000000000668",
       "descricao": "BRINCOS BOTÂNICA",
@@ -12,66 +21,12 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000772",
-      "descricao": "BRINCOS CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "29,90",
-      "imagem": "imagens/produtos/2000000000772.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000770",
-      "descricao": "BRINCOS CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "68,00",
-      "imagem": "imagens/produtos/2000000000770.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000757",
-      "descricao": "BRINCOS CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "76,00",
-      "imagem": "imagens/produtos/2000000000757.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000320",
-      "descricao": "BRINCOS CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "45,00",
-      "imagem": "imagens/produtos/2000000000320.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000764",
-      "descricao": "BRINCOS CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "45,00",
-      "imagem": "imagens/produtos/2000000000764.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000771",
-      "descricao": "BRINCOS CERÂMICA",
+      "descricao": "BRINCOS CONCHAS DA AREIA",
       "colecao": "GERAL",
       "categoria": "CERÂMICA",
       "preco": "53,00",
       "imagem": "imagens/produtos/2000000000771.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000765",
-      "descricao": "BRINCOS CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "46,00",
-      "imagem": "imagens/produtos/2000000000765.jpg",
       "destaque": ""
     },
     {
@@ -111,6 +66,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000772",
+      "descricao": "BRINCOS GEOMETRIA DA NOITE",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "29,90",
+      "imagem": "imagens/produtos/2000000000772.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000402",
       "descricao": "BRINCOS GOTA DE OLIVA",
       "colecao": "GERAL",
@@ -138,6 +102,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000764",
+      "descricao": "BRINCOS MEIA-LUA DE BARRO",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "45,00",
+      "imagem": "imagens/produtos/2000000000764.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000738",
       "descricao": "BRINCOS PÊNDULO URBANO",
       "colecao": "GERAL",
@@ -145,6 +118,24 @@
       "preco": "50,00",
       "imagem": "imagens/produtos/2000000000738.jpg",
       "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000320",
+      "descricao": "BRINCOS RECIFES",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "45,00",
+      "imagem": "imagens/produtos/2000000000320.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000765",
+      "descricao": "BRINCOS RIOS DA NOITE",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "46,00",
+      "imagem": "imagens/produtos/2000000000765.jpg",
+      "destaque": ""
     },
     {
       "codigo": "2000000000334",
@@ -165,12 +156,30 @@
       "destaque": "novidade"
     },
     {
+      "codigo": "2000000000757",
+      "descricao": "BRINCOS VELAS DO MAR",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "76,00",
+      "imagem": "imagens/produtos/2000000000757.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000667",
       "descricao": "BRINCOS ÓRBITA",
       "colecao": "GERAL",
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "30,00",
       "imagem": "imagens/produtos/2000000000667.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000788",
+      "descricao": "COLAR AREIA SERENA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "80,00",
+      "imagem": "imagens/produtos/2000000000788.jpg",
       "destaque": ""
     },
     {
@@ -192,6 +201,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000619",
+      "descricao": "COLAR BOSQUE DE LUZ",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "160,00",
+      "imagem": "imagens/produtos/2000000000619.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000781",
       "descricao": "COLAR BRISA AZUL",
       "colecao": "GERAL",
@@ -207,78 +225,6 @@
       "categoria": "BIJUTERIA",
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000730.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000563",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "90,00",
-      "imagem": "imagens/produtos/2000000000563.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000767",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "160,00",
-      "imagem": "imagens/produtos/2000000000767.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000755",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "160,00",
-      "imagem": "imagens/produtos/2000000000755.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000769",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "98,00",
-      "imagem": "imagens/produtos/2000000000769.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000619",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "160,00",
-      "imagem": "imagens/produtos/2000000000619.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000096",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "89,00",
-      "imagem": "imagens/produtos/2000000000096.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000788",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "80,00",
-      "imagem": "imagens/produtos/2000000000788.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000762",
-      "descricao": "COLAR CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "98,00",
-      "imagem": "imagens/produtos/2000000000762.jpg",
       "destaque": ""
     },
     {
@@ -306,6 +252,15 @@
       "categoria": "BIJUTERIA",
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000751.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000762",
+      "descricao": "COLAR DUNAS NOTURNAS",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "98,00",
+      "imagem": "imagens/produtos/2000000000762.jpg",
       "destaque": ""
     },
     {
@@ -351,6 +306,15 @@
       "categoria": "BIJUTERIA",
       "preco": "85,00",
       "imagem": "imagens/produtos/2000000000741.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000096",
+      "descricao": "COLAR ENCONTRO DO BOSQUE",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "89,00",
+      "imagem": "imagens/produtos/2000000000096.jpg",
       "destaque": ""
     },
     {
@@ -414,6 +378,15 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "60,00",
       "imagem": "imagens/produtos/2000000000429.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000767",
+      "descricao": "COLAR FOLHA DA NOITE",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "160,00",
+      "imagem": "imagens/produtos/2000000000767.jpg",
       "destaque": ""
     },
     {
@@ -496,6 +469,15 @@
       "preco": "120,00",
       "imagem": "imagens/produtos/2000000000572.jpg",
       "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000769",
+      "descricao": "COLAR LUA DE PEDRA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "98,00",
+      "imagem": "imagens/produtos/2000000000769.jpg",
+      "destaque": ""
     },
     {
       "codigo": "2000000000072",
@@ -597,6 +579,15 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000563",
+      "descricao": "COLAR TERRA ACOLHEDORA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "90,00",
+      "imagem": "imagens/produtos/2000000000563.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000782",
       "descricao": "COLAR TRANÇADO",
       "colecao": "GERAL",
@@ -615,21 +606,12 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000763",
-      "descricao": "CONJUNTO CERÂMICA",
+      "codigo": "2000000000755",
+      "descricao": "COLAR ÓRBITA DO MAR",
       "colecao": "GERAL",
       "categoria": "CERÂMICA",
-      "preco": "168,00",
-      "imagem": "imagens/produtos/2000000000763.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000768",
-      "descricao": "CONJUNTO CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "195,00",
-      "imagem": "imagens/produtos/2000000000768.jpg",
+      "preco": "160,00",
+      "imagem": "imagens/produtos/2000000000755.jpg",
       "destaque": ""
     },
     {
@@ -642,6 +624,24 @@
       "destaque": ""
     },
     {
+      "codigo": "2000000000763",
+      "descricao": "CONJUNTO TRAMAS DE BARRO",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "168,00",
+      "imagem": "imagens/produtos/2000000000763.jpg",
+      "destaque": ""
+    },
+    {
+      "codigo": "2000000000768",
+      "descricao": "CONJUNTO VERDE AURORA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "195,00",
+      "imagem": "imagens/produtos/2000000000768.jpg",
+      "destaque": ""
+    },
+    {
       "codigo": "2000000000784",
       "descricao": "GARGANTILHA AURA CERÂMICA",
       "colecao": "GERAL",
@@ -649,15 +649,6 @@
       "preco": "190,00",
       "imagem": "imagens/produtos/2000000000784.jpg",
       "destaque": "novidade"
-    },
-    {
-      "codigo": "2000000000783",
-      "descricao": "GARGANTILHA CERÂMICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA",
-      "preco": "90,00",
-      "imagem": "imagens/produtos/2000000000783.jpg",
-      "destaque": ""
     },
     {
       "codigo": "2000000000754",
@@ -676,6 +667,15 @@
       "preco": "160,00",
       "imagem": "imagens/produtos/2000000000699.jpg",
       "destaque": "novidade"
+    },
+    {
+      "codigo": "2000000000783",
+      "descricao": "GARGANTILHA MEIA-LUA DOURADA",
+      "colecao": "GERAL",
+      "categoria": "CERÂMICA",
+      "preco": "90,00",
+      "imagem": "imagens/produtos/2000000000783.jpg",
+      "destaque": ""
     },
     {
       "codigo": "2000000000663",
