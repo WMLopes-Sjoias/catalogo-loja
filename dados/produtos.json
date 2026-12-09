@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "08/12/2026 22:58",
+  "ultima_atualizacao": "09/12/2026 01:07",
   "total_produtos": 80,
   "produtos": [
     {
@@ -117,7 +117,7 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "50,00",
       "imagem": "imagens/produtos/2000000000738.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000320",
@@ -135,7 +135,7 @@
       "categoria": "CERÂMICA",
       "preco": "46,00",
       "imagem": "imagens/produtos/2000000000765.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000334",
@@ -153,7 +153,7 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "65,00",
       "imagem": "imagens/produtos/2000000000251.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000757",
@@ -279,7 +279,7 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "85,00",
       "imagem": "imagens/produtos/2000000000649.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000657",
@@ -351,7 +351,7 @@
       "categoria": "BIJUTERIA",
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000430.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000171",
@@ -369,7 +369,7 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "120,00",
       "imagem": "imagens/produtos/2000000000069.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000429",
@@ -486,7 +486,7 @@
       "categoria": "BIJUTERIA",
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000072.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000760",
@@ -495,7 +495,7 @@
       "categoria": "CERÂMICA",
       "preco": "139,00",
       "imagem": "imagens/produtos/2000000000760.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000044",
@@ -504,7 +504,7 @@
       "categoria": "BIJUTERIA",
       "preco": "40,00",
       "imagem": "imagens/produtos/2000000000044.jpg",
-      "destaque": "novidade"
+      "destaque": ""
     },
     {
       "codigo": "2000000000589",
@@ -558,7 +558,7 @@
       "categoria": "CERÂMICA",
       "preco": "160,00",
       "imagem": "imagens/produtos/2000000000672.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000740",
@@ -585,7 +585,7 @@
       "categoria": "CERÂMICA",
       "preco": "90,00",
       "imagem": "imagens/produtos/2000000000563.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000782",
@@ -675,7 +675,7 @@
       "categoria": "CERÂMICA",
       "preco": "90,00",
       "imagem": "imagens/produtos/2000000000783.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000663",
@@ -702,7 +702,7 @@
       "categoria": "FOLHEADO A OURO",
       "preco": "160,00",
       "imagem": "imagens/produtos/2000000000789.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000571",
@@ -711,7 +711,7 @@
       "categoria": "FOLHEADO A OURO",
       "preco": "180,00",
       "imagem": "imagens/produtos/2000000000571.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     },
     {
       "codigo": "2000000000559",
@@ -720,7 +720,7 @@
       "categoria": "FOLHEADO A OURO",
       "preco": "180,00",
       "imagem": "imagens/produtos/2000000000559.jpg",
-      "destaque": ""
+      "destaque": "novidade"
     }
   ]
 }
