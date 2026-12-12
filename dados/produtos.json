@@ -1,6 +1,6 @@
 {
-  "ultima_atualizacao": "10/12/2026 10:26",
-  "total_produtos": 80,
+  "ultima_atualizacao": "11/12/2026 22:27",
+  "total_produtos": 76,
   "produtos": [
     {
       "codigo": "2000000000770",
@@ -9,15 +9,6 @@
       "categoria": "CERÂMICA",
       "preco": "68,00",
       "imagem": "imagens/produtos/2000000000770.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000668",
-      "descricao": "BRINCOS BOTÂNICA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000668.jpg",
       "destaque": ""
     },
     {
@@ -90,15 +81,6 @@
       "categoria": "CERÂMICA PLÁSTICA",
       "preco": "30,00",
       "imagem": "imagens/produtos/2000000000632.jpg",
-      "destaque": ""
-    },
-    {
-      "codigo": "2000000000471",
-      "descricao": "BRINCOS LUA PÚRPURA",
-      "colecao": "GERAL",
-      "categoria": "CERÂMICA PLÁSTICA",
-      "preco": "30,00",
-      "imagem": "imagens/produtos/2000000000471.jpg",
       "destaque": ""
     },
     {
@@ -534,15 +516,6 @@
       "destaque": ""
     },
     {
-      "codigo": "2000000000752",
-      "descricao": "COLAR PÉROLA DA LAGOA",
-      "colecao": "GERAL",
-      "categoria": "BIJUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000752.jpg",
-      "destaque": ""
-    },
-    {
       "codigo": "2000000000785",
       "descricao": "COLAR PÉROLAS DA TERRA",
       "colecao": "GERAL",
@@ -558,15 +531,6 @@
       "categoria": "CERÂMICA",
       "preco": "160,00",
       "imagem": "imagens/produtos/2000000000672.jpg",
-      "destaque": "novidade"
-    },
-    {
-      "codigo": "2000000000740",
-      "descricao": "COLAR RESERVA NATURAL",
-      "colecao": "GERAL",
-      "categoria": "BIJUTERIA",
-      "preco": "40,00",
-      "imagem": "imagens/produtos/2000000000740.jpg",
       "destaque": "novidade"
     },
     {
